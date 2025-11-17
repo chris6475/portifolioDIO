@@ -1,0 +1,21 @@
+#apresentacao {
+    background: url(../imgs/overlay.png),url(../imgs/edificio.avif) center center no-repeat fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+ 
+
+      
+}
+
+#contato{
+    background: url(../imgs/overlay.png),url(../imgs/edificio.avif) center center no-repeat fixed;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    height: 150vh;
+
+
+}
